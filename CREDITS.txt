@@ -1,0 +1,3 @@
+3D body (body.bin), CC BY-SA 4.0. Muscle map: Z-Anatomy / BodyParts3D, CC BY-SA 4.0. Body: MakeHuman, CC0. Taken from ecorche-body by Aygun Alp Kagan; pose, face and muscle edges changed.
+Flat body drawing: react-native-body-highlighter, MIT, HichamELBSI.
+Icons: Lucide, ISC License. Font: Inter, SIL Open Font License 1.1.
